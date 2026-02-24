@@ -2,8 +2,9 @@
 Prueba técnica previa a la entrevista-BancoGeff-Api 
 MI API REST desarrollada en .NET 8 
 
-Tecnologías utilizadas ok__ 
+Tecnologías utilizadas ok__
 .NET 8  // Entity Framework Core // SQLite //Swagger
+
 *****Cómo ejecutar el proyecto*****
 -Clonar el repositorio
 -Ejecutar el comando:
@@ -11,6 +12,8 @@ Tecnologías utilizadas ok__
 -dotnet run
 -Acceder a:
 -https://localhost:xxxx/swagger
+
+
 *****Endpoints disponibles***** 
 ***GET /api/movimientos
 Permite obtener movimientos con filtros opcionales:
@@ -19,11 +22,14 @@ fechaFin
 categoria
 page
 pageSize
+
+
 ***GET /api/movimientos/resumen
 Devuelve un resumen de:
 Total de movimientos
 Total ingresos
 Total gastos
+
 
 ********** La API permite:
 +Listar movimientos con filtros dinámicos por fecha y categoría
